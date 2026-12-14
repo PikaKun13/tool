@@ -1,0 +1,32 @@
+{
+  "name": "yomipop",
+  "displayName": "YomiPop",
+  "description": "エディターの右クリックメニューに「YomiPop で読みを表示」を足します（この PC で動いている YomiPop に送ります）。",
+  "version": "1.0.0",
+  "publisher": "local",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "vscode": "^1.74.0" },
+  "categories": ["Other"],
+  "icon": "icon.png",
+  "extensionKind": ["ui"],
+  "capabilities": {
+    "untrustedWorkspaces": { "supported": true },
+    "virtualWorkspaces": true
+  },
+  "main": "./extension.js",
+  "activationEvents": [],
+  "contributes": {
+    "commands": [
+      { "command": "yomipop.read", "title": "YomiPop で読みを表示" }
+    ],
+    "menus": {
+      "editor/context": [
+        { "command": "yomipop.read", "when": "editorHasSelection", "group": "9_cutcopypaste@10" }
+      ],
+      "commandPalette": [
+        { "command": "yomipop.read", "when": "editorHasSelection" }
+      ]
+    }
+  }
+}

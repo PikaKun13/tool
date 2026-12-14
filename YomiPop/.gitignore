@@ -1,0 +1,8 @@
+__pycache__/
+
+# 実行時に YomiPop.pyw の横に作られる個人設定（API キーが入ることがある）・ログ
+YomiPop.ini
+YomiPop.log
+
+# tools\make_vsix.py で作る（integrations\vscode の中身から、いつでも作り直せる）
+integrations/vscode/*.vsix
